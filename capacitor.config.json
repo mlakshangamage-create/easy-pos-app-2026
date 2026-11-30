@@ -1,0 +1,6 @@
+{
+  "appId": "lk.easypos.app",
+  "appName": "Easy POS",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
