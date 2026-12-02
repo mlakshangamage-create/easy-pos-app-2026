@@ -1,6 +1,8 @@
 {
-  "appId": "lk.easypos.app",
+  "appId": "com.easypos.app",
   "appName": "Easy POS",
   "webDir": "www",
-  "bundledWebRuntime": false
+  "server": {
+    "androidScheme": "https"
+  }
 }
